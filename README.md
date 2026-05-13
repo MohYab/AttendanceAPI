@@ -139,29 +139,29 @@ Servern körs nu på: `http://localhost:3000` 🚀
 attendance-api/
 ├── src/
 │   ├── config/
-│   │   └── database.ts          # Databaskoppling med connection pool
+│   │   └── database.ts          
 │   ├── types/
-│   │   └── index.ts             # TypeScript interfaces
+│   │   └── index.ts             
 │   ├── models/
-│   │   ├── studentModel.ts      # Databasåtkomst för studenter
-│   │   ├── lessonModel.ts       # Databasåtkomst för lektioner
-│   │   └── attendanceModel.ts   # Databasåtkomst för närvaro (med JOINs)
-│   ├── controllers/             # (Kommer att skapas)
-│   ├── routes/                  # (Kommer att skapas)
-│   ├── middleware/              # (Kommer att skapas)
-│   ├── utils/                   # (Kommer att skapas)
-│   └── server.ts                # Huvudservern med Express
-├── dist/                        # Kompilerad JavaScript (skapas vid build)
-├── .env                         # Miljövariabler (GIT-IGNORERAS!)
-├── .env.example                 # Mall för miljövariabler
-├── .gitignore                   # Git ignore-fil
-├── package.json                 # NPM dependencies och scripts
-├── tsconfig.json                # TypeScript konfiguration
-├── seed_data.sql                # Testdata för databasen
-└── README.md                    # Denna fil
+│   │   ├── studentModel.ts      
+│   │   ├── lessonModel.ts       
+│   │   └── attendanceModel.ts   
+│   ├── controllers/             
+│   ├── routes/                  
+│   ├── middleware/              
+│   ├── utils/                   
+│   └── server.ts                
+├── dist/                        
+├── .env                         
+├── .env.example                 
+├── .gitignore                   
+├── package.json                 
+├── tsconfig.json                
+├── seed_data.sql                
+└── README.md        
 
 
-## Funktionalitet (Projektkrav)
+## Funktionalitet
 
 - Server körs utan error
 - async/await pattern konsekvent genom hela applikationen
@@ -225,8 +225,4 @@ YabTec
 - [TypeScript dokumentation](https://www.typescriptlang.org/)
 - [mysql2 dokumentation](https://github.com/sidorares/node-mysql2)
 - [Node.js dokumentation](https://nodejs.org/)
-
-
-
-
 
