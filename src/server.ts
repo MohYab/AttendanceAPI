@@ -88,7 +88,7 @@ app.get('/health', async (req, res) => {
 });
 
 
-// STUDENT ENDPOINTS (TEST)
+// STUDENT ENDPOINTS
 
 // Hämta alla studenter
 app.get('/api/students', async (req, res) => {
@@ -152,7 +152,7 @@ app.get('/api/students/class/:className', async (req, res) => {
   }
 });
 
-// LESSON ENDPOINTS (TEST)
+// LESSON ENDPOINTS
 
 // Hämta alla lektioner
 app.get('/api/lessons', async (req, res) => {
@@ -199,7 +199,7 @@ app.get('/api/lessons/:id', async (req, res) => {
 });
 
 
-// ATTENDANCE ENDPOINTS (TEST)
+// ATTENDANCE ENDPOINTS
 
 // Hämta all närvaro (med detaljer)
 app.get('/api/attendance', async (req, res) => {
@@ -258,7 +258,7 @@ app.get('/api/attendance/lesson/:lessonId', async (req, res) => {
 });
 
 
-// STATISTIK ENDPOINTS (VG)
+// STATISTIK ENDPOINTS
 // Statistik för en student
 app.get('/api/stats/student/:studentId', async (req, res) => {
   try {
