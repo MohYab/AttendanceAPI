@@ -18,7 +18,7 @@ app.use(express.urlencoded({ extended: true }));
 // Test route
 app.get('/', (req, res) => {
   res.json({ 
-    message: 'Attendance API is running! 🚀',
+    message: 'Attendance API is running!',
     version: '1.0.0'
   });
 });
@@ -34,7 +34,7 @@ app.get('/health', async (req, res) => {
 
 // Starta servern
 app.listen(PORT, async () => {
-  console.log(`🚀 Server körs på http://localhost:${PORT}`);
+  console.log(`Server körs på http://localhost:${PORT}`);
   
   // Testa databaskoppling vid start
   await testConnection();

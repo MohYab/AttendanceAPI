@@ -4,7 +4,8 @@ import dotenv from 'dotenv';
 // Ladda miljövariabler från .env
 dotenv.config();
 
-// Skapa connection pool (bättre än enskilda connections)
+// Skapa connection pool
+
 export const pool = mysql.createPool({
   host: process.env.DB_HOST || 'localhost',
   user: process.env.DB_USER || 'root',
