@@ -40,7 +40,7 @@ mysql -u root -p
 CREATE DATABASE attendance_db;
 USE attendance_db;
 
-# Kör SQL-skript för tabeller (se database-schema nedan)
+# Kör SQL-skript för tabeller
 ```
 
 ### Steg 4: Konfigurera miljövariabler
@@ -136,6 +136,8 @@ Servern körs nu på: `http://localhost:3000` 🚀
 
 
 ## 📁 Projektstruktur
+
+```bach
 attendance-api/
 ├── src/
 │   ├── config/
@@ -159,7 +161,7 @@ attendance-api/
 ├── tsconfig.json                
 ├── seed_data.sql                
 └── README.md        
-
+```
 
 ## Funktionalitet
 
