@@ -1,47 +1,3 @@
-/*
-import express from 'express';
-import cors from 'cors';
-import dotenv from 'dotenv';
-import { testConnection } from './config/database.js';
-
-// Ladda miljövariabler
-dotenv.config();
-
-const app = express();
-const PORT = process.env.PORT || 3000;
-
-// Middleware
-app.use(cors());
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
-
-// Test route
-app.get('/', (req, res) => {
-  res.json({ 
-    message: 'Attendance API is running!',
-    version: '1.0.0'
-  });
-});
-
-// Health check endpoint
-app.get('/health', async (req, res) => {
-  const dbOk = await testConnection();
-  res.status(dbOk ? 200 : 503).json({
-    status: dbOk ? 'healthy' : 'unhealthy',
-    database: dbOk ? 'connected' : 'disconnected'
-  });
-});
-
-// Starta servern
-app.listen(PORT, async () => {
-  console.log(`Server körs på http://localhost:${PORT}`);
-  
-  // Testa databaskoppling vid start
-  await testConnection();
-});
-*/
-
-
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
@@ -322,3 +278,44 @@ app.listen(PORT, async () => {
   
   await testConnection();
 });
+
+
+
+/*
+
+// Ladda miljövariabler
+dotenv.config();
+
+const app = express();
+const PORT = process.env.PORT || 3000;
+
+// Middleware
+app.use(cors());
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Test route
+app.get('/', (req, res) => {
+  res.json({ 
+    message: 'Attendance API is running!',
+    version: '1.0.0'
+  });
+});
+
+// Health check endpoint
+app.get('/health', async (req, res) => {
+  const dbOk = await testConnection();
+  res.status(dbOk ? 200 : 503).json({
+    status: dbOk ? 'healthy' : 'unhealthy',
+    database: dbOk ? 'connected' : 'disconnected'
+  });
+});
+
+// Starta servern
+app.listen(PORT, async () => {
+  console.log(`Server körs på http://localhost:${PORT}`);
+  
+  // Testa databaskoppling vid start
+  await testConnection();
+});
+*/
