@@ -18,6 +18,8 @@ Ett backend-system för att registrera och hantera studentnärvaro på lektioner
 - MySQL/MariaDB
 - npm eller yarn
 
+## Setup
+
 ### Steg 1: Klona/Ladda ner projektet
 
 ```bash
@@ -60,8 +62,13 @@ PORT=3000
 NODE_ENV=development
 ```
 
+### Steg 5: Lägg till testdata
 
-### Steg 5: Starta servern
+```bash
+mysql -u root -p attendance_db < seed_data.sql
+```
+
+### Steg 6: Starta servern
 
 **Utvecklingsläge (med auto-reload):**
 ```bash
@@ -96,7 +103,7 @@ Servern körs nu på: `http://localhost:3000` 🚀
 - `GET /api/attendance/student/:studentId` - Närvaro för en student
 - `GET /api/attendance/lesson/:lessonId` - Närvaro för en lektion
 
-### Statistics (VG-krav)
+### Statistics
 - `GET /api/stats/student/:studentId` - Närvarostatistik för student
 - `GET /api/stats/lesson/:lessonId` - Närvarostatistik för lektion
 - `GET /api/stats/class/:className` - Närvarostatistik för klass
